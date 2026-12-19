@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio | Scripter Lua y Luau</title>
+<meta name="description" content="Portafolio de un scripter: Lua, Luau, HTML, CSS, JavaScript, Roblox y anti-exploit.">
+<style>
+:root{--bg:#1a1b26;--pn:#16161e;--ln:#2f334d;--tx:#c0caf5;--mu:#8089b3;--k:#bb9af7;--s:#9ece6a;--f:#7aa2f7;--o:#ff9e64;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{font:1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--tx)}
+code,.m{font-family:ui-monospace,"JetBrains Mono","Fira Code",Consolas,monospace}
+a{color:var(--f)}a:hover{color:var(--o)}
+a:focus-visible{outline:2px solid var(--o);outline-offset:3px}
+.w{max-width:860px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--ln)}
+header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:16px;padding-bottom:16px}
+header b{font-family:ui-monospace,Consolas,monospace;color:var(--s)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--mu);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--tx)}
+section{padding:56px 0 8px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:48px 0 12px}
+h2{font-size:1.5rem;margin-bottom:18px}
+.lead{color:var(--mu);max-width:62ch;margin-bottom:26px}
+.win{background:var(--pn);border:1px solid var(--ln);border-radius:8px;overflow:hidden}
+.tab{padding:8px 16px;border-bottom:1px solid var(--ln);color:var(--mu);font-size:.85rem}
+pre{padding:18px;overflow-x:auto;font-size:.92rem;line-height:1.7}
+.k{color:var(--k)}.s{color:var(--s)}.f{color:var(--f)}.c{color:var(--mu);font-style:italic}
+.out{padding:12px 18px;border-top:1px solid var(--ln);color:var(--mu);font-size:.88rem}
+.out b{color:var(--s);font-weight:400}
+.row{display:grid;grid-template-columns:170px 1fr;gap:6px 24px;padding:16px 0;border-top:1px solid var(--ln)}
+.row dt{color:var(--o);font-family:ui-monospace,Consolas,monospace;font-size:.92rem}
+.row dd{margin:0}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{padding:9px 18px;border:1px solid var(--ln);border-radius:6px;text-decoration:none;color:var(--tx)}
+.btn.p{background:var(--f);border-color:var(--f);color:#10121c;font-weight:600}
+.btn:hover{border-color:var(--o);color:var(--o)}
+.btn.p:hover{background:var(--o);color:#10121c}
+footer{margin-top:64px;border-top:1px solid var(--ln);padding:24px 0;color:var(--mu);font-size:.9rem}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="w"><b data-name>Onlyikgmxr</b>
+<nav><a href="#sobre">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
+
+<main class="w">
+<h1>Hola, soy <span data-name>Onlyikgmxr</span>.</h1>
+<p class="lead">Scripter de Lua y Luau. Hago sistemas para juegos, protección anti-exploit y páginas web.</p>
+
+<div class="win"><div class="tab m">portafolio.lua</div>
+<pre><code><span class="k">local</span> dev = {
+  nombre = <span class="s">"<span data-name>Onlyikgmxr</span>"</span>,
+  rol = <span class="s">"Scripter"</span>,
+  lenguajes = { <span class="s">"Lua"</span>, <span class="s">"Luau"</span>, <span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span> },
+  tambien = { <span class="s">"Roblox Studio"</span>, <span class="s">"Node.js"</span>, <span class="s">"Git"</span>, <span class="s">"Anti-exploit"</span> },
+}
+
+<span class="k">function</span> <span class="f">dev:saludar</span>()
+  <span class="k">return</span> <span class="s">"Hola, soy "</span> .. <span class="k">self</span>.nombre
+<span class="k">end</span>
+
+<span class="f">print</span>(dev:<span class="f">saludar</span>())
+<span class="c">-- ¿Trabajamos juntos?</span></code></pre>
+<div class="out m">Output: <b>Hola, soy <span data-name>Onlyikgmxr</span></b></div></div>
+<div class="btns"><a class="btn p" href="#proyectos">Ver proyectos</a><a class="btn" data-gh href="#" target="_blank" rel="noopener">Mi GitHub</a><a class="btn" href="#contacto">Contactarme</a></div>
+
+<section id="sobre"><h2>Sobre mí</h2>
+<p class="lead">Hago scripts para juegos de Roblox y también páginas web. Me gusta que todo funcione bien y que sea difícil de romper, por eso le dedico tiempo a la parte anti-exploit.</p></section>
+
+<section id="habilidades"><h2>Habilidades</h2>
+<dl>
+<div class="row"><dt>Lenguajes</dt><dd>Lua, Luau, HTML5, CSS3, JavaScript, JSON</dd></div>
+<div class="row"><dt>Roblox</dt><dd>Roblox Studio, ModuleScripts, RemoteEvents y RemoteFunctions, DataStores, raycasting, interfaces con ScreenGui, programación orientada a objetos en Luau</dd></div>
+<div class="row"><dt>Seguridad</dt><dd>Validación en el servidor, anti-hook, detección de trampas, límites de frecuencia en remotes, registros y sanciones</dd></div>
+<div class="row"><dt>Web</dt><dd>HTML semántico, Flexbox y Grid, animaciones CSS, DOM, fetch y async/await, diseño responsive</dd></div>
+<div class="row"><dt>Herramientas</dt><dd>Git, GitHub, GitHub Pages, VS Code, Node.js</dd></div>
+</dl></section>
+
+<section id="servicios"><h2>Servicios</h2>
+<dl>
+<div class="row"><dt>Scripts para juegos</dt><dd>Sistemas de armas, combate, inventario, rondas y equipos en Luau.</dd></div>
+<div class="row"><dt>Anti-exploit</dt><dd>Validación en el servidor para que silent aim y auto shot no funcionen, con detección y sanciones.</dd></div>
+<div class="row"><dt>Interfaces</dt><dd>Menús y HUDs para Roblox, y páginas con HTML, CSS y JavaScript.</dd></div>
+<div class="row"><dt>Mejoras a tu juego</dt><dd>Reviso tu juego, corrijo errores y arreglo la interfaz.</dd></div>
+</dl></section>
+
+<section id="proyectos"><h2>Proyectos</h2>
+<div id="repos"><p class="lead">Cargando…</p></div></section>
+
+<section id="contacto"><h2>Contacto</h2><p class="lead">Cuéntame qué necesitas y lo hablamos.</p>
+<dl>
+<div class="row"><dt>GitHub</dt><dd><a id="ghl" data-gh href="#" target="_blank" rel="noopener"></a></dd></div>
+<div class="row"><dt>Discord</dt><dd id="dc"></dd></div>
+<div class="row"><dt>Roblox</dt><dd><a id="rb" href="#" target="_blank" rel="noopener">Ver mi perfil</a></dd></div>
+</dl></section>
+</main>
+
+<footer><div class="w">© <span id="yr"></span> <span data-name>Onlyikgmxr</span></div></footer>
+
+<script>
+const CONFIG={nombre:"Onlyikgmxr",github:"onlyikgmxr",discord:"onlyikgmxrr",roblox:""};
+
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+$$("[data-name]").forEach(e=>e.textContent=CONFIG.nombre);
+$$("[data-gh]").forEach(e=>e.href="https://github.com/"+CONFIG.github);
+$("#ghl").textContent="github.com/"+CONFIG.github;
+$("#dc").textContent=CONFIG.discord;
+if(CONFIG.roblox)$("#rb").href=CONFIG.roblox;else $("#rb").closest(".row").remove();
+$("#yr").textContent=new Date().getFullYear();
+document.title="Portafolio | "+CONFIG.nombre;
+
+const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const box=$("#repos");
+fetch("https://api.github.com/users/"+CONFIG.github+"/repos?sort=updated&per_page=30")
+.then(r=>r.ok?r.json():Promise.reject())
+.then(l=>{
+  l=l.filter(x=>!x.fork).slice(0,8);
+  if(!l.length)return Promise.reject();
+  box.textContent="";
+  const dl=mk("dl");
+  l.forEach(x=>{
+    const r=mk("div","row"),dt=mk("dt"),a=mk("a","",x.name);
+    a.href=x.html_url;a.target="_blank";a.rel="noopener";dt.append(a);
+    const dd=mk("dd","",(x.description||"Sin descripción todavía.")+(x.language?" ("+x.language+")":"")+(x.stargazers_count?" ★ "+x.stargazers_count:""));
+    r.append(dt,dd);dl.append(r);
+  });
+  box.append(dl);
+})
+.catch(()=>{box.textContent="";const p=mk("p","lead","Mis proyectos están en mi "),a=mk("a","","GitHub");a.href="https://github.com/"+CONFIG.github;a.target="_blank";a.rel="noopener";p.append(a,".");box.append(p)});
+</script>
+</body>
+</html>
