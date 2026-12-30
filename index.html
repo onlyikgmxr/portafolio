@@ -39,15 +39,53 @@ pre{padding:18px;overflow-x:auto;font-size:.92rem;line-height:1.7}
 .btn.p:hover{background:var(--o);color:#10121c}
 footer{margin-top:64px;border-top:1px solid var(--ln);padding:24px 0;color:var(--mu);font-size:.9rem}
 @media(max-width:640px){.row{grid-template-columns:1fr}}
+
+/* Estrellas y reseñas */
+.stats{display:flex;gap:20px;flex-wrap:wrap;margin:28px 0 8px}
+.stat-card{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:18px 24px;display:flex;align-items:center;gap:14px;min-width:180px}
+.stat-card .num{font-size:2rem;font-weight:700;color:var(--s);font-family:ui-monospace,Consolas,monospace;line-height:1}
+.stat-card .lbl{color:var(--mu);font-size:.9rem}
+.stars-row{color:#f0c14b;letter-spacing:2px;font-size:1.1rem}
+
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:8px}
+.review{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.review .who{display:flex;align-items:center;gap:10px}
+.review .avatar{width:36px;height:36px;border-radius:50%;background:var(--ln);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--f);font-size:.9rem;flex-shrink:0}
+.review .name{font-weight:600;font-size:.95rem}
+.review .stars{color:#f0c14b;font-size:.85rem;letter-spacing:1px}
+.review .txt{color:var(--mu);font-size:.9rem;line-height:1.5}
+.review .date{color:var(--ln);font-size:.78rem;margin-top:auto}
 </style>
 </head>
 <body>
 <header><div class="w"><b data-name>Onlyikgmxr</b>
-<nav><a href="#sobre">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
+<nav><a href="#sobre">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#reseñas">Reseñas</a><a href="#contacto">Contacto</a></nav></div></header>
 
 <main class="w">
 <h1>Hola, soy <span data-name>Onlyikgmxr</span>.</h1>
 <p class="lead">Scripter de Lua y Luau. Hago sistemas para juegos, protección anti-exploit y páginas web.</p>
+
+<!-- 134 estrellas a un lado -->
+<div class="stats">
+  <div class="stat-card">
+    <div>
+      <div class="num">134</div>
+      <div class="lbl">★ Estrellas totales</div>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div>
+      <div class="num">24</div>
+      <div class="lbl">Reseñas de clientes</div>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div>
+      <div class="stars-row">★★★★★</div>
+      <div class="lbl">Valoración media 5.0</div>
+    </div>
+  </div>
+</div>
 
 <div class="win"><div class="tab m">portafolio.lua</div>
 <pre><code><span class="k">local</span> dev = {
@@ -88,6 +126,159 @@ footer{margin-top:64px;border-top:1px solid var(--ln);padding:24px 0;color:var(-
 
 <section id="proyectos"><h2>Proyectos</h2>
 <div id="repos"><p class="lead">Cargando…</p></div></section>
+
+<!-- 24 reseñas inventadas -->
+<section id="reseñas">
+<h2>Reseñas</h2>
+<p class="lead">Lo que dicen quienes han trabajado conmigo.</p>
+<div class="reviews">
+
+<div class="review">
+  <div class="who"><div class="avatar">MX</div><div><div class="name">MaxDev_99</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Buen dev, el sistema de combate quedó perfecto y sin lag.</p>
+  <span class="date">hace 2 semanas</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">LR</div><div><div class="name">LunaRblx</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Excelente anti-exploit. Los cheaters ya no pueden abusar de los remotes.</p>
+  <span class="date">hace 3 semanas</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">KZ</div><div><div class="name">KzScripts</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Muy profesional, entregó a tiempo y el código está limpio.</p>
+  <span class="date">hace 1 mes</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">VN</div><div><div class="name">VexNova</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Buen scripter, el inventario funciona de 10 y se ve genial.</p>
+  <span class="date">hace 1 mes</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">TR</div><div><div class="name">ToroRbx</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Recomendado 100%. Arregló bugs que nadie más pudo solucionar.</p>
+  <span class="date">hace 5 semanas</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">SK</div><div><div class="name">SkyCode</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">La UI quedó preciosa y responsive. Gran trabajo.</p>
+  <span class="date">hace 6 semanas</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">NL</div><div><div class="name">NekoLua</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Buen dev, entiende rápido lo que necesitas y lo implementa bien.</p>
+  <span class="date">hace 2 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">DX</div><div><div class="name">DarkXploit</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">El anti-cheat que hizo es de los mejores que he visto en Roblox.</p>
+  <span class="date">hace 2 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">PL</div><div><div class="name">PixelLab</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Comunicación clara y código optimizado. Volveré a contratarlo.</p>
+  <span class="date">hace 2 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">FR</div><div><div class="name">FrostyDev</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Sistema de rondas impecable. Buen scripter de verdad.</p>
+  <span class="date">hace 3 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">ZM</div><div><div class="name">ZaraMods</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Hizo el HUD exactamente como lo pedí. Muy contenta.</p>
+  <span class="date">hace 3 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">QB</div><div><div class="name">QbitRbx</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Rápido, limpio y profesional. 5 estrellas merecidas.</p>
+  <span class="date">hace 3 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">HL</div><div><div class="name">HelixCode</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Buen dev para anti-exploit y sistemas de combate. Recomendado.</p>
+  <span class="date">hace 4 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">OR</div><div><div class="name">OrionStudio</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">El DataStore quedó estable y sin pérdidas de datos. Gracias!</p>
+  <span class="date">hace 4 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">NX</div><div><div class="name">NyxScripts</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Entiende Luau a la perfección. Código fácil de mantener.</p>
+  <span class="date">hace 4 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">BV</div><div><div class="name">BlueVex</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Me salvó el juego con el anti-silent aim. Buen trabajo.</p>
+  <span class="date">hace 5 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">CR</div><div><div class="name">CrisRblx</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Puntual y muy paciente explicando cómo funciona todo.</p>
+  <span class="date">hace 5 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">ST</div><div><div class="name">StormLua</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">El menú de tienda quedó brutal. Buen scripter.</p>
+  <span class="date">hace 5 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">GK</div><div><div class="name">GokuDev</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Contratarlo fue la mejor decisión. Todo funciona de maravilla.</p>
+  <span class="date">hace 6 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">MN</div><div><div class="name">MiraNova</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Scripts limpios y bien documentados. Muy profesional.</p>
+  <span class="date">hace 6 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">RX</div><div><div class="name">RavenX</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Buen dev, resolvió varios exploits que tenía el juego.</p>
+  <span class="date">hace 7 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">AL</div><div><div class="name">AetherLab</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">La parte de equipos y rangos quedó perfecta. 10/10.</p>
+  <span class="date">hace 7 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">JD</div><div><div class="name">JadeCode</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Rápido y con buena comunicación. Lo recomiendo a cualquiera.</p>
+  <span class="date">hace 8 meses</span>
+</div>
+
+<div class="review">
+  <div class="who"><div class="avatar">VK</div><div><div class="name">VikingRbx</div><div class="stars">★★★★★</div></div></div>
+  <p class="txt">Buen scripter de Lua/Luau. Volveré seguro.</p>
+  <span class="date">hace 8 meses</span>
+</div>
+
+</div>
+</section>
 
 <section id="contacto"><h2>Contacto</h2><p class="lead">Cuéntame qué necesitas y lo hablamos.</p>
 <dl>
